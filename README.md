@@ -1,27 +1,20 @@
-<!--
-## 🎲 GitHub Stats
-<p align="left"> 
-  <img alt="Top Langs" height="150px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sifi-border&hide=jupyter%20notebook,html&layout=compact&show_icons=true&theme=cobalt" />
-  <img alt="github stats" height="150px" src="https://github-readme-stats.vercel.app/api?username=sifi-border&theme=cobalt&show_icons=ture" />
-</p>
- -->
+Software Engineer in Japan. Interested in Rust and chess.
 
-## 🏆 AtCoder Trophies
-[![sifi_border](https://img.shields.io/endpoint?url=https%3A%2F%2Fatcoder-badges.now.sh%2Fapi%2Fatcoder%2Fjson%2Fsifi_border&style=for-the-badge)](https://atcoder.jp/users/sifi_border)
+<!-- POSTS:START -->
 
- [![AtCoder Trophies](https://atcoder-trophies.vercel.app/api/v1/atcoder?username=sifi_border&rank=SSS,SS,S,AAA,AA,A)](https://github.com/KATO-Hiro/AtCoderTrophies)
- 
-<!--
-**sifi-border/sifi-border** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<samp>2026-12-18</samp>&emsp;[🦀 Anthropic公式のRust SDKを触ってみる](https://blog.sifi-border.net/posts/anthropic_rust_sdk/)<br>
+<samp>2026-12-16</samp>&emsp;[Bests of 2026](https://blog.sifi-border.net/posts/bests_of_2026/)<br>
+<samp>2026-12-12</samp>&emsp;[わたし注意報(前編)](https://blog.sifi-border.net/posts/watashi-chuiho/)<br>
+<samp>2026-12-02</samp>&emsp;[AWS SAA 受験記](https://blog.sifi-border.net/posts/aws_saa/)<br>
+<samp>2026-10-01</samp>&emsp;[ubuntu server setup](https://blog.sifi-border.net/posts/setup_ubuntu_server/)
 
-Here are some ideas to get you started:
+<!-- POSTS:END -->
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<samp>
+  <a href="https://sifi-border.net/">website</a> ·
+  <a href="https://blog.sifi-border.net/">blog</a> ·
+  <a href="https://zenn.dev/sifi_border">zenn</a> ·
+  <a href="https://atcoder.jp/users/sifi_border">atcoder</a> ·
+  <a href="https://x.com/sifi_border">x</a> ·
+  <a href="https://bsky.app/profile/sifi-border.net">bluesky</a>
+</samp>
