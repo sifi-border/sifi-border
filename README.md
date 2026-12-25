@@ -2,11 +2,11 @@ Software Engineer in Japan. Interested in Rust and chess.
 
 <!-- POSTS:START -->
 
+<samp>2026-12-25</samp>&emsp;[migratory flyway](https://blog.sifi-border.net/posts/blog-migration/)<br>
 <samp>2026-12-24</samp>&emsp;[わたし注意報(後編)](https://blog.sifi-border.net/posts/watashi-chuiho-2/)<br>
 <samp>2026-12-18</samp>&emsp;[🦀 Anthropic公式のRust SDKを触ってみる](https://blog.sifi-border.net/posts/anthropic_rust_sdk/)<br>
 <samp>2026-12-16</samp>&emsp;[Bests of 2026](https://blog.sifi-border.net/posts/bests_of_2026/)<br>
-<samp>2026-12-12</samp>&emsp;[わたし注意報(前編)](https://blog.sifi-border.net/posts/watashi-chuiho/)<br>
-<samp>2026-12-02</samp>&emsp;[AWS SAA 受験記](https://blog.sifi-border.net/posts/aws_saa/)
+<samp>2026-12-12</samp>&emsp;[わたし注意報(前編)](https://blog.sifi-border.net/posts/watashi-chuiho/)
 
 <!-- POSTS:END -->
 
